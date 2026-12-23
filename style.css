@@ -1,0 +1,24 @@
+:root { --felt: #14292e; --cream: #ede5d4; --soft: #b9bdb3; --line: rgba(237, 229, 212, .16); }
+* { box-sizing: border-box; }
+html { background: var(--felt); color: var(--cream); -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.hero { display: block; width: 100%; height: min(42vw, 420px); object-fit: cover; object-position: left center; }
+main, footer { max-width: 660px; margin: 0 auto; padding: 0 24px; }
+main { padding-top: 56px; }
+h1, h2 { font-family: Copperplate, "Copperplate Gothic Light", Georgia, serif; font-weight: 700; letter-spacing: .04em; line-height: 1.2; }
+h1 { font-size: clamp(32px, 7vw, 46px); margin: 0 0 16px; }
+h2 { font-size: 21px; margin: 48px 0 8px; }
+h3 { font-size: 17px; margin: 28px 0 4px; }
+p, ul { margin: 0 0 14px; }
+.lead { font-size: 20px; line-height: 1.5; }
+.quiet, footer { color: var(--soft); font-size: 15px; }
+a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--cream); outline-offset: 4px; }
+.mail { font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
+dl { margin: 0; }
+dt { font-weight: 600; margin-top: 14px; }
+dd { margin: 0; }
+summary { cursor: pointer; }
+details p { font-size: 14px; color: var(--soft); margin-top: 12px; }
+footer { margin-top: 64px; padding-top: 20px; padding-bottom: 48px; border-top: 1px solid var(--line); }
+footer a { margin-right: 20px; }
